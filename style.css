@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 body{--bg:#fcfbf7;--bg-glass:rgba(252,251,247,.88);--ink:#17233b;--blue:#224fb5;--line:#dcdedc;--grey:#586275;--wash:#eef2fa;--card:#ffffff;--ok:#1b7a4b;--ok-bg:#e8f6ee;--amber:#9a6100;--amber-bg:#fdf4e3;--warn:#b22e28;--warn-bg:#fbeceb;margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"PingFang SC",sans-serif}
-.dark{--bg:#161c28;--bg-glass:rgba(22,28,40,.88);--ink:#edeff6;--blue:#98baff;--line:#364259;--grey:#b9c5da;--wash:#212e45;--card:#1b2333;--ok:#62d69a;--ok-bg:#163326;--amber:#f0b958;--amber-bg:#382b12;--warn:#ff9389;--warn-bg:#3c1f22;color-scheme:dark}
-.dark .hero img{filter:invert(1) hue-rotate(180deg) brightness(1.45)}
+.dark{--bg:#141517;--bg-glass:rgba(20,21,23,.88);--ink:#e5e7eb;--blue:#7aa7ff;--line:#2d3139;--grey:#9ca3af;--wash:#1f2228;--card:#1a1c20;--ok:#5cc995;--ok-bg:#172921;--amber:#e2b15c;--amber-bg:#2c2416;--warn:#e87a70;--warn-bg:#301d1f;color-scheme:dark}
+.dark .hero img{filter:invert(1) hue-rotate(180deg) saturate(.88) brightness(1.22);opacity:.92}
 header{position:sticky;top:0;z-index:10;background:var(--bg-glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 #progress{position:absolute;left:0;bottom:-1px;height:2.5px;width:0;background:var(--blue);transition:width .25s ease}
 nav,main{width:min(1040px,88%);margin:auto}
@@ -235,7 +235,7 @@ h3.prose+p.prose{margin-top:9px}
 .compare .col{width:17%;height:100%;position:relative;display:flex;align-items:flex-end;justify-content:center}
 .compare .bar-fill{width:100%;background:var(--blue);opacity:.78;position:relative;border-radius:5px 5px 0 0;transition:height .35s ease}
 .compare .col:nth-child(odd) .bar-fill{background:var(--grey);opacity:.62}
-.compare .bar-fill strong{position:absolute;left:0;width:100%;top:6px;font-size:12.5px;color:var(--bg);text-shadow:0 1px 2px rgba(0,0,0,.22)}
+.compare .bar-fill strong{position:absolute;left:0;width:100%;top:6px;font-size:12.5px;color:var(--bg);font-weight:700}
 .compare .x-lbl{position:absolute;top:calc(100% + 6px);left:-18%;width:136%;font-size:12px;color:var(--grey);white-space:nowrap}
 .compare .dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--ink);border:2px solid var(--card);transform:translate(-50%,50%);z-index:2;transition:bottom .3s}
 .compare .dot.bad{background:var(--warn);transform:translate(-50%,2px)}
@@ -249,7 +249,7 @@ h3.prose+p.prose{margin-top:9px}
 
 /* Reading typography */
 article{--accent:#b22e28}
-.dark article{--accent:#ff9389}
+.dark article{--accent:#e87a70}
 article .chapter{font-weight:550;letter-spacing:.045em}
 article h2{letter-spacing:.012em;margin-bottom:28px;text-wrap:pretty}
 article .prose{white-space:pre-wrap;overflow-wrap:anywhere}

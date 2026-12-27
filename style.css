@@ -292,3 +292,60 @@ article p.prose:not(.sample)+p.sample:has(+p.prose:not(.sample)),article p.prose
  .tree>li:nth-child(3){animation-delay:.12s}
  .tree>li:nth-child(4){animation-delay:.18s}
 }
+
+/* 动手实践与各节共用的操作示例 */
+.try-link{padding:9px 22px;border-radius:8px;border:1px solid var(--blue);color:var(--blue);font-weight:550}
+.try-link:hover,.step-list a:hover{background:var(--wash)}
+.hero-actions .meta-pills{flex-basis:100%;background:none;border:none;padding:0}
+.practice{max-width:840px;margin:44px auto 0;overflow-wrap:anywhere}
+.practice a:not(.start),.instruction button{color:var(--blue)}
+.practice h1{font-size:clamp(32px,5vw,48px);margin-top:25px}
+.practice>p{color:var(--grey);font-size:18px;margin:12px 0 30px}
+.step-list{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.step-list a{padding:11px 8px;font-size:14px;text-align:center;border-top:2px solid var(--line)}
+.practice .step-list a:not([aria-current]),.step-list a:not([aria-current]) small{color:var(--grey)}
+.practice small,.example-report small{width:auto}
+.step-list small{display:block;font:15px Georgia,serif;margin-bottom:4px}
+.step-list [aria-current]{border-color:var(--blue);background:var(--wash);font-weight:650}
+.task{max-width:710px;margin:40px auto 32px}
+.task h2{font-size:30px;margin:6px 0 18px}
+.task>p{line-height:1.9;font-size:17px}
+.task .verify{padding:14px 18px;border-left:3px solid var(--ok);background:var(--ok-bg);font-size:15px}
+.verify strong{display:block;color:var(--ok)}
+.practice footer{max-width:710px;margin:auto;border-top:1px solid var(--line);padding:20px 0;gap:14px}
+.instruction{padding:14px 20px 18px;margin:22px 0;background:var(--wash);border-radius:10px;border:1px solid var(--line)}
+.instruction>div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.instruction button{padding:5px 12px;flex:none;border:1px solid var(--line);background:var(--card);border-radius:6px;font-weight:550}
+.instruction button:hover{border-color:var(--blue)}
+.instruction p{font-size:16px;line-height:1.85;margin:12px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.instruction [role=status]{color:var(--ok);font-size:14px}
+.instruction [role=status]:not(:empty){display:block;margin-top:8px}
+.guide-shot{margin:26px 0;text-align:center}
+.guide-shot>div{display:flex;align-items:center;justify-content:center;gap:12px;padding:16px;background:var(--wash);border-radius:12px}
+.guide-shot a{min-width:0}
+.guide-shot img{display:block;width:auto;max-width:100%;max-height:365px;margin:auto;border-radius:10px;cursor:zoom-in}
+.guide-shot figcaption{font-size:14px;color:var(--grey);margin-top:8px}
+.example-report{border-block:1px solid var(--line);margin:24px 0}
+.example-report summary{color:var(--blue);font-size:16px;justify-content:space-between}
+.example-report>div:first-of-type{background:white;color:#17233b;margin:0 auto;padding:3% 5%;max-width:650px;border:1px solid var(--line);border-radius:8px}
+.example-report h3{color:#17233b;margin:8px 0 12px;font-size:22px}
+.example-report p{font-size:15px;line-height:1.7;margin:12px auto}
+.example-report table,.example-report svg{width:100%}
+.example-report th,.example-report td{padding:7px 2px;text-align:center;color:#17233b;background:white;border-bottom:1px solid #ddd}
+.example-report small{color:#586275;overflow-wrap:anywhere}
+.example-report .resources{padding:0;border:0;margin:10px 0}
+.example-report .resources a{margin:0;padding:9px 0}
+@media(max-width:760px){
+ .step-list{grid-template-columns:repeat(3,1fr)}
+ .step-list a{padding:9px 2px;font-size:13px}
+ .practice{margin-top:22px}
+ .task{margin-top:24px}
+ .task h2{font-size:25px}
+ .instruction{padding:12px 14px 15px}
+ .instruction p,.task>p{font-size:15px}
+ .instruction>div{gap:6px;font-size:15px}
+ .guide-shot>div{padding:8px;gap:6px}
+ .try-link{padding:7px 18px;font-size:15px}
+ .practice footer{font-size:14px}
+ .practice footer .start{padding:8px 12px}
+}
